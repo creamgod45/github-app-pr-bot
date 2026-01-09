@@ -84,7 +84,7 @@ describe("My Probot app", () => {
 
       // Test that a comment is posted
       .post("/repos/hiimbex/testing-things/issues/1/comments", (body: any) => {
-        expect(body).toMatchObject({ body: "Thanks for opening this pull request!" });
+        expect(body).toMatchObject({ body: "感謝您提交此 Pull Request！" });
         return true;
       })
       .reply(200);

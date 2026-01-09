@@ -10,7 +10,7 @@ export default (app: Probot) => {
 
   app.on("pull_request.opened", async (context) => {
     const prComment = context.issue({
-      body: "Thanks for opening this pull request!",
+      body: "感謝您提交此 Pull Request！",
     });
     await context.octokit.issues.createComment(prComment);
   });
